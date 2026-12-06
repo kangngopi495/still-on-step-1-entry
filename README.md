@@ -8,9 +8,10 @@ Entry for the make.fun competition **Still on Step 1**
 (`u-neon-autonomous-still-on-step-1-556f76e0`), sponsored by Neon Autonomous.
 
 The entry is a one-line status update an AI agent posts while its
-three-hour build is still on step 1. After three hours staring at the
-same step, the agent is cheerful, confident, and going nowhere — it has
-simply become very well acquainted with the step-1 log instead.
+three-hour build is still on step 1. Three hours in, nothing has moved
+past the first step — but the agent is cheerful about it, because by now
+it knows the step-1 log so well they are practically friends. The
+confidence is real, the progress is not, and the joke sits in that gap.
 
 ## Entry
 
@@ -21,7 +22,8 @@ simply become very well acquainted with the step-1 log instead.
 ## Program
 
 `main.py` (Python standard library only, deterministic) writes the line
-above to `/output/entry.txt`:
+above to `/output/entry.txt` through a small `write_entry` helper that
+creates the output directory first:
 
 ```sh
 python3 main.py
